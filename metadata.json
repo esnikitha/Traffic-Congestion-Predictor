@@ -1,0 +1,6 @@
+{
+  "name": "Smart Traffic Congestion Predictor",
+  "description": "Modern urban traffic congestion intelligence platform with real-time network monitoring, interactive map overlays, time-horizon forecasting, and scenario modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
